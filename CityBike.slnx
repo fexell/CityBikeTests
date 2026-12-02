@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CityBike.Core/CityBike.Core.csproj" />
+  </Folder>
+</Solution>
